@@ -8,6 +8,8 @@
 
 **个人免费使用**　桃笺 2.7.2 无需激活码，未授权第三方收费代售。请从 [PaccoPerin 的官方发布页](https://github.com/PaccoPerin/peachpost-updates/releases/latest) 获取软件。
 
+[商店版隐私政策](PRIVACY-STORE.md) · [使用规范与举报](COMMUNITY.md)　遇到骚扰、冒用身份或其他不当内容，可在「设置 → 隐私」暂停本机同步，并按规范私下联系开发者。请勿在公开讨论区粘贴信件或配对信息。
+
 ## 软件预览
 
 ![两只桌宠追逐、相依、亲吻、分享食物、看星星和盖被子](screenshots/idle-pair-2.7.2.gif)
